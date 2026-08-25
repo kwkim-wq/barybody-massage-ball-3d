@@ -61,7 +61,8 @@
       <p style="margin-top:2px">1: 정면 &nbsp;|&nbsp; 2: 위 &nbsp;|&nbsp; 3: 우측 &nbsp;|&nbsp; 4: 후면 &nbsp;|&nbsp; 5: 아이소</p>
     </div>
     <div id="tabs">
-      <div class="tab active" onclick="loadModel('converted/ball-v4.glb', this)">윗면 사진 기반</div>
+      <div class="tab active" onclick="loadModel('converted/ball-v3.glb', this)">정면 사진 기반</div>
+      <div class="tab" onclick="loadModel('converted/ball-v4.glb', this)">윗면 사진 기반</div>
     </div>
   </div>
 
@@ -236,7 +237,7 @@
     };
 
     // 첫 모델 로드
-    loadModel('converted/ball-v4.glb', document.querySelector('.tab.active'));
+    loadModel('converted/ball-v3.glb', document.querySelector('.tab.active'));
 
     // Resize
     window.addEventListener('resize', () => {
